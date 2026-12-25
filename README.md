@@ -8,15 +8,16 @@ I'm a graduate student at the University of Southern California, specializing in
 
 | Project | Highlights |
 | --- | --- |
-| **[512-bit SRAM Array](https://github.com/Magnificvs/512-bit-SRAM-Array)** | Team-designed 45 nm CMOS SRAM, from transistor-level schematics and layout to parasitic-extracted simulation. |
-| **Cardinal 16-Node Chip Multiprocessor** | 64-bit SIMD execution RTL, 4 × 4 mesh NoC, arbitration, backpressure, and system-level verification. |
-| **Logic Simulation & ATPG** | C++ circuit levelization, parallel stuck-at fault simulation, and PODEM test-pattern generation. |
-| **[CMOS Design](https://github.com/Magnificvs/CMOS-Design)** | Digital circuit design practice and CMOS implementation. |
+| **[512-bit SRAM Array](https://github.com/Magnificvs/512-bit-SRAM-Array)** | 45 nm CMOS, 32 × 16 logical organization; transistor-level 4:1 column multiplexer design and layout, DRC/LVS, and parasitic-extracted simulation. |
+| **Cardinal 16-Node Chip Multiprocessor** | 64-bit SIMD execution RTL and 4 × 4 mesh NoC integration; directed tests for arbitration and backpressure, plus a team SDF-annotated post-synthesis test that matched 2,048 expected memory locations at a 15 ns clock period. |
+| **Logic Simulation & ATPG** | C++ circuit levelization, parallel stuck-at fault simulation, and PODEM test-pattern generation, supported by Python regression automation. |
+| **Physical Design & EDA** | Quadratic placement using GORDIAN and a six-point Cadence Innovus utilization sweep (30–80%) to evaluate detailed-route wirelength. |
+| **[CMOS Design](https://github.com/Magnificvs/CMOS-Design)** | Transistor-level digital circuit design practice and CMOS implementation. |
 
 ## Technical toolkit
 
 - **Digital design:** Verilog, RTL design, ASIC/SoC integration, computer architecture, NoC, SRAM, logic synthesis, static timing analysis (STA), and DFT/ATPG
-- **Verification & implementation:** Directed simulation, waveform debugging, gate-level verification, logic equivalence checking (LEC), place and route, DRC/LVS, parasitic extraction
+- **Verification & implementation:** Directed simulation, waveform debugging, SDF-annotated gate-level simulation, logic equivalence checking (LEC), place and route, DRC/LVS, parasitic extraction
 - **Programming & automation:** C, C++, Python, MATLAB, Linux, Git, Make/CMake
 - **EDA tools:** Synopsys Design Compiler and DesignWare; Cadence Innovus, Virtuoso, Spectre, Quantus, Conformal, NC-Sim, and SimVision; Siemens QuestaSim
 
